@@ -2,21 +2,19 @@
 
 ## Status
 
-Implemented — Dashboard mock data; production build verification blocked by environment permissions
+No active feature
+
+## Feature
+
+<!-- Define the next feature here -->
 
 ## Goals
 
-- Add `src/lib/mock-data.ts` as the dashboard's single source of mock data.
-- Include the current user, seven system item types, six collections, and representative items.
-- Keep the file declarative, with no helper methods or database dependencies.
+<!-- Define goals here -->
 
 ## Notes
 
-- Use the dashboard screenshot for sample names, favorites, and pinned items.
-- Store collection memberships on items; counts can be derived by the UI.
-- File and image records contain display metadata only; no uploaded assets are provided.
-- Validation: ESLint and TypeScript pass. Production build is blocked by Turbopack's local port binding permission error after retrying with elevated permissions.
-- No unit test script exists, and this data-only change has no browser UI to verify yet.
+<!-- Additional context here -->
 
 ## History
 
@@ -34,3 +32,12 @@ Implemented — Dashboard mock data; production build verification blocked by en
 - Added typed, declarative exports for the current user, seven item types, six collections, and nine sample items in `src/lib/mock-data.ts`.
 - Included tags, favorites, pinned items, timestamps, and collection memberships without helper methods.
 - Lint and TypeScript checks pass; production build verification remains blocked by environment permissions.
+
+### Dashboard UI Phase 1 — Completed
+
+- Implemented [Dashboard UI Phase 1 Spec](features/dashboard-phase-1-spec.md) on `feature/dashboard-phase-1`, using [the dashboard screenshot](screenshots/dashboard-ui-main.png) as the visual reference.
+- Initialized shadcn/ui with the Radix Nova preset and installed Button and Input components.
+- Added `/dashboard` with a responsive layout, DevStash branding, display-only top bar controls, and Sidebar/Main placeholders.
+- Enabled dark mode by default and connected the theme to the existing Geist fonts.
+- Added the screenshot's outlined New Collection button with a folder-plus icon beside New Item; controls wrap below search on mobile.
+- Lint, production build, and desktop/mobile browser checks pass.
