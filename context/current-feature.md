@@ -41,3 +41,12 @@ No active feature
 - Enabled dark mode by default and connected the theme to the existing Geist fonts.
 - Added the screenshot's outlined New Collection button with a folder-plus icon beside New Item; controls wrap below search on mobile.
 - Lint, production build, and desktop/mobile browser checks pass.
+
+### Dashboard UI Phase 2 — Completed
+
+- Implemented [Dashboard UI Phase 2 Spec](features/dashboard-phase-2-spec.md) on `feature/dashboard-phase-2`, building on the Phase 1 shell and using [the dashboard screenshot](screenshots/dashboard-ui-main.png) as the visual reference.
+- Added a collapsible desktop sidebar that retains an icon rail with navigation links, the logo, and user avatar when collapsed; labels remain accessible and appear on hover.
+- Used shadcn/ui Sheet for the mobile/tablet drawer, Avatar with initials fallback for the user area, and Collapsible for the Collections section, expanded by default.
+- Displayed item type links and counts, favorite collections, and the five most recently updated collections using `src/lib/mock-data.ts` directly.
+- Used the project's `cn` utility for dynamic class names.
+- Lint, TypeScript, and production build checks pass; the dashboard returns HTTP 200. Automated browser verification was not performed because Chrome launch permission was declined; no unit test script is configured.
