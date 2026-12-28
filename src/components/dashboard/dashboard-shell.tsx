@@ -41,12 +41,12 @@ export function DashboardShell({ children, header, sidebar }: DashboardShellProp
 
   return (
     <div className="min-h-svh lg:flex">
-      <aside id="desktop-sidebar" aria-label="Sidebar" data-collapsed={!sidebarOpen} className={cn("group/sidebar sticky top-0 hidden h-svh shrink-0 flex-col border-r bg-sidebar text-sidebar-foreground lg:flex", sidebarOpen ? "w-68" : "w-18")}>
+      <aside id="desktop-sidebar" aria-label="Sidebar" data-collapsed={!sidebarOpen} className={cn("group/sidebar sticky top-0 hidden h-svh shrink-0 flex-col border-r bg-muted/40 text-sidebar-foreground lg:flex", sidebarOpen ? "w-68" : "w-18")}>
         <div className="shrink-0 border-b"><Brand /></div>
         {sidebar}
       </aside>
       <div className="min-w-0 flex-1">
-        <div className="flex items-center justify-between border-b bg-sidebar pr-4 lg:hidden">
+        <div className="flex items-center justify-between border-b bg-muted/40 pr-4 lg:hidden">
           <Brand />
           <Sheet open={drawerOpen} onOpenChange={setDrawerOpen}>
             <SheetTrigger asChild>
@@ -54,7 +54,7 @@ export function DashboardShell({ children, header, sidebar }: DashboardShellProp
                 <PanelLeft className="size-5" aria-hidden="true" />
               </Button>
             </SheetTrigger>
-            <SheetContent side="left" showCloseButton={false} aria-describedby={undefined} className="max-w-[calc(100vw-2rem)] gap-0 bg-sidebar p-0 text-sidebar-foreground data-[side=left]:h-dvh data-[side=left]:w-80 motion-reduce:animate-none motion-reduce:transition-none" onClick={(event) => {
+            <SheetContent side="left" showCloseButton={false} aria-describedby={undefined} className="max-w-[calc(100vw-2rem)] gap-0 bg-muted/40 p-0 text-sidebar-foreground data-[side=left]:h-dvh data-[side=left]:w-80 motion-reduce:animate-none motion-reduce:transition-none" onClick={(event) => {
               if (event.target instanceof Element && event.target.closest("a")) setDrawerOpen(false);
             }}>
               <SheetTitle className="sr-only">DevStash navigation</SheetTitle>

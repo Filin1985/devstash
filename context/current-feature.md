@@ -50,3 +50,12 @@ No active feature
 - Displayed item type links and counts, favorite collections, and the five most recently updated collections using `src/lib/mock-data.ts` directly.
 - Used the project's `cn` utility for dynamic class names.
 - Lint, TypeScript, and production build checks pass; the dashboard returns HTTP 200. Automated browser verification was not performed because Chrome launch permission was declined; no unit test script is configured.
+
+### Dashboard UI Phase 3 — Completed
+
+- Implemented [Dashboard UI Phase 3 Spec](features/dashboard-phase-3-spec.md) on `feature/dashboard-phase-3` with shadcn/ui Card and Badge components.
+- Added four stats cards derived from mock records, six collections ordered by update date, pinned items, and the 10 most recent items.
+- Extracted reusable item-card, pinned-items, recent-items, and stats-card components, with shared favorite indicators and collection type icons.
+- Matched collection left-border colors and bottom-row type icons to the reference, using `cn` for dynamic classes; section headings are Collections and Pinned.
+- Applied the search field's background class to cards and the sidebar and centered dashboard content with a 1280px maximum width.
+- Lint, TypeScript, and production build checks pass. Generated HTML checks verified counts and ordering during implementation. No unit test script is configured; final visual browser verification remains pending.
